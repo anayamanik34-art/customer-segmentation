@@ -35,3 +35,11 @@ The script writes `outputs/customer_segments.csv` and `outputs/segment_profiles.
 - `outputs/` — generated segment assignments and profiles (ignored by Git)
 
 This is a portfolio demonstration, not a targeting or customer eligibility system.
+
+## Screenshots and sample output
+
+This is a Python analysis rather than a graphical app. The generated customer_segments.csv and segment_profiles.csv are the main reviewable outputs.
+
+## Business value
+
+Cluster profiles can help an analyst explore behavioural patterns and form hypotheses for further research. The synthetic sample and diagnostic score are not evidence that the segments will generalize to real customers.
