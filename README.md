@@ -43,3 +43,7 @@ This is a Python analysis rather than a graphical app. The generated customer_se
 ## Business value
 
 Cluster profiles can help an analyst explore behavioural patterns and form hypotheses for further research. The synthetic sample and diagnostic score are not evidence that the segments will generalize to real customers.
+
+## Tech stack
+
+Python 3.10+ · pandas · scikit-learn · K-means clustering.
